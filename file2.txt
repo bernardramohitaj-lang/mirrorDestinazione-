@@ -1,0 +1,1 @@
+file di testo 2 , obbiettivo è verificare se riesco a fare un conflitto , quindi modifico il file da remoto tramite github in questo caso aggiungo un file alla repo da qui , poi vado in locale e provo a fare le modifiche e i push , in teoria dovrei ottenere un conflitto 
