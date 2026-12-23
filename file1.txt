@@ -1,1 +1,2 @@
-PRIMA MODIFICA 
+PRIMA MODIFICA
+seconda modifica per vedere il comportamente di git fetch --all quando pusho soltanto su un remote in questo caso remote-a  
